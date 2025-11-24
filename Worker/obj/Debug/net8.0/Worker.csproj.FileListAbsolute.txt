@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\isci idare etme\Worker\obj\Debug\net8.0\Worker.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\isci idare etme\Worker\obj\Debug\net8.0\Worker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\isci idare etme\Worker\obj\Debug\net8.0\Worker.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\isci idare etme\Worker\obj\Debug\net8.0\Worker.AssemblyInfo.cs
+C:\Users\user\Desktop\isci idare etme\Worker\obj\Debug\net8.0\Worker.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\isci idare etme\Worker\bin\Debug\net8.0\Worker.exe
+C:\Users\user\Desktop\isci idare etme\Worker\bin\Debug\net8.0\Worker.deps.json
+C:\Users\user\Desktop\isci idare etme\Worker\bin\Debug\net8.0\Worker.runtimeconfig.json
+C:\Users\user\Desktop\isci idare etme\Worker\bin\Debug\net8.0\Worker.dll
+C:\Users\user\Desktop\isci idare etme\Worker\bin\Debug\net8.0\Worker.pdb
+C:\Users\user\Desktop\isci idare etme\Worker\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\user\Desktop\isci idare etme\Worker\obj\Debug\net8.0\Worker.csproj.Up2Date
+C:\Users\user\Desktop\isci idare etme\Worker\obj\Debug\net8.0\Worker.dll
+C:\Users\user\Desktop\isci idare etme\Worker\obj\Debug\net8.0\refint\Worker.dll
+C:\Users\user\Desktop\isci idare etme\Worker\obj\Debug\net8.0\Worker.pdb
+C:\Users\user\Desktop\isci idare etme\Worker\obj\Debug\net8.0\Worker.genruntimeconfig.cache
+C:\Users\user\Desktop\isci idare etme\Worker\obj\Debug\net8.0\ref\Worker.dll

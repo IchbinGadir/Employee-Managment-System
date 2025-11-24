@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|c:\\users\\user\\desktop\\isci idare etme\\worker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|c:\\users\\user\\desktop\\isci idare etme\\worker\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|solutionrelative:services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|c:\\users\\user\\desktop\\isci idare etme\\worker\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|solutionrelative:models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|c:\\users\\user\\desktop\\isci idare etme\\worker\\exceptions\\fileloadexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|solutionrelative:exceptions\\fileloadexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|c:\\users\\user\\desktop\\isci idare etme\\worker\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|c:\\users\\user\\desktop\\isci idare etme\\worker\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|solutionrelative:models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|c:\\users\\user\\desktop\\isci idare etme\\worker\\models\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|solutionrelative:models\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|c:\\users\\user\\desktop\\isci idare etme\\worker\\models\\workinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|solutionrelative:models\\workinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|c:\\users\\user\\desktop\\isci idare etme\\worker\\exceptions\\duplicateemployeeexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|solutionrelative:exceptions\\duplicateemployeeexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|c:\\users\\user\\desktop\\isci idare etme\\worker\\exceptions\\namelengthexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|solutionrelative:exceptions\\namelengthexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|c:\\users\\user\\desktop\\isci idare etme\\worker\\exceptions\\invalidsalaryexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|solutionrelative:exceptions\\invalidsalaryexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|c:\\users\\user\\desktop\\isci idare etme\\worker\\exceptions\\invalidworkinfoexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|solutionrelative:exceptions\\invalidworkinfoexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|c:\\users\\user\\desktop\\isci idare etme\\worker\\exceptions\\nameemptyexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|solutionrelative:exceptions\\nameemptyexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|c:\\users\\user\\desktop\\isci idare etme\\worker\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{779D84B5-8B4E-42A5-999A-8C0620F2885B}|Worker.csproj|solutionrelative:models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Models\\Contact.cs",
+              "RelativeDocumentMoniker": "Models\\Contact.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Models\\Contact.cs",
+              "RelativeToolTip": "Models\\Contact.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T11:40:49.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "Services\\EmployeeService.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAgwHEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:43:33.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DuplicateEmployeeException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Exceptions\\DuplicateEmployeeException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\DuplicateEmployeeException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Exceptions\\DuplicateEmployeeException.cs",
+              "RelativeToolTip": "Exceptions\\DuplicateEmployeeException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:01:17.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WorkInfo.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Models\\WorkInfo.cs",
+              "RelativeDocumentMoniker": "Models\\WorkInfo.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Models\\WorkInfo.cs",
+              "RelativeToolTip": "Models\\WorkInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:13:43.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "Models\\Person.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Models\\Person.cs",
+              "RelativeToolTip": "Models\\Person.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAtwCMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:17:21.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAwwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:23:21.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IPrintable.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Models\\IPrintable.cs",
+              "RelativeDocumentMoniker": "Models\\IPrintable.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Models\\IPrintable.cs",
+              "RelativeToolTip": "Models\\IPrintable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T16:46:47.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAkwFMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T11:23:43.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FileLoadException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Exceptions\\FileLoadException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\FileLoadException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Exceptions\\FileLoadException.cs",
+              "RelativeToolTip": "Exceptions\\FileLoadException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:43:07.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NameLengthException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Exceptions\\NameLengthException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\NameLengthException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Exceptions\\NameLengthException.cs",
+              "RelativeToolTip": "Exceptions\\NameLengthException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:41:45.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InvalidSalaryException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Exceptions\\InvalidSalaryException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\InvalidSalaryException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Exceptions\\InvalidSalaryException.cs",
+              "RelativeToolTip": "Exceptions\\InvalidSalaryException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:42:06.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InvalidWorkInfoException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Exceptions\\InvalidWorkInfoException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\InvalidWorkInfoException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Exceptions\\InvalidWorkInfoException.cs",
+              "RelativeToolTip": "Exceptions\\InvalidWorkInfoException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:42:41.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NameEmptyException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Exceptions\\NameEmptyException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\NameEmptyException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Exceptions\\NameEmptyException.cs",
+              "RelativeToolTip": "Exceptions\\NameEmptyException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T17:41:19.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "Models\\Enums.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\isci idare etme\\Worker\\Models\\Enums.cs",
+              "RelativeToolTip": "Models\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T15:59:32.915Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
